@@ -14,7 +14,6 @@ I enjoy building Java desktop and web applications, learning backend development
 - 🎓 Umschulung – Fachinformatikerin für Anwendungsentwicklung
 - 📍 Düsseldorf, Germany
 - 🌍 Languages: German (B2), English (Basic), Ukrainian, Russian
-- 🚀 Looking for a Praktikum in Software Development
 
 ---
 
