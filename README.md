@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Olena 👋
 
-<!--
-**ellnik/ellnik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Java Developer in Training
 
-Here are some ideas to get you started:
+I'm currently studying software development in Germany.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technologies
+- Java
+- Spring Boot
+- SQL
+- Git & GitHub
+- Linux
+
+### 🚀 Current Projects
+- TerminErinnerung
+- CRM Web Application
+- Library Management System
+- Guess Game
+
+### 🎯 Goals
+- Become a Java Backend Developer
+- Complete my Umschulung
+- Find a Praktikum
+
+### 📫 Contact
+- GitHub: https://github.com/ellnik
