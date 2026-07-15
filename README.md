@@ -29,7 +29,7 @@ I enjoy building Java desktop and web applications using Java, Swing, JSP, Servl
 
 📂 Git & GitHub
 
-💻 Eclipse & IntelliJ IDEA
+💻 Eclipse, Netbeans, Visual Studio Code, IntelliJ IDEA
 
 🏗️ MVC Architecture
 
